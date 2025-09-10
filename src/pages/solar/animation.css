@@ -1,0 +1,103 @@
+@keyframes moveLight {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0px, 300px); /* แนวตรงลงล่าง */
+    opacity: 0;
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}
+
+.move-light {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background-color: yellow;
+  border-radius: 50%;
+  opacity: 0;
+  top: 25%;
+  left: 49%;
+}
+
+/* ไม่ใช้ translate(-50%, -50%) อีกแล้ว */
+
+.up-path {
+  animation: moveUp 2s linear infinite;
+}
+
+.left-path {
+  animation: moveLeft 2s linear infinite;
+}
+
+.right-path {
+  animation: moveRight 2s linear infinite;
+}
+
+/* ทิศทางพุ่งออกแบบเสถียร */
+@keyframes moveUp {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0, 250px);
+    opacity: 0;
+  }
+}
+
+@keyframes moveLeft {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(60px, 250px); /* ระยะสั้นลง */
+    opacity: 0;
+  }
+}
+
+@keyframes moveRight {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-60px, 250px); /* ระยะสั้นลง */
+    opacity: 0;
+  }
+}
+
+.solar-ring {
+  position: absolute;
+  top: -15%;
+  left: -15%;
+  width: 30vw; /* Responsive ขนาด */
+  height: 30vw;
+  max-width: 210px;
+  max-height: 210px;
+  border: 3px solid #ffd700;
+  border-radius: 50%;
+  transform: translate(-30%, -30%);
+  animation: pulseRing 3s ease-in-out infinite;
+  z-index: 0;
+}
+

@@ -1,0 +1,68 @@
+@keyframes electricAnimationTop {
+    0% {
+        bottom: 100%;
+        left: 100%;
+    }
+
+    50% {
+        bottom: 100%;
+        left: 0%;
+    }
+
+    100% {
+        bottom: 0%;
+        left: 0%;
+    }
+}
+
+.electric-current {
+    position: absolute;
+    width: 24px; 
+    height: 24px;
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    border-radius: 0;
+    translate: -13px 10px;
+    background-image: url("../../assets/image/thunder-green.png");
+    animation: electricAnimationTop 2s linear infinite;
+}
+
+.electric-current.ball-5 {
+    animation-delay: 2s;
+}
+
+@keyframes electricAnimationButtom {
+    0% {
+        top: 0;
+        left: 0;
+    }
+
+    50% {
+        top: 0%;
+        left: 100%;
+    }
+
+    100% {
+        top: 100%;
+        left: 100%;
+    }
+}
+
+.electric-current2 {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    translate: -10px -15px;
+    background-image: url("../../assets/image/thunder-blue.png");
+    animation: electricAnimationButtom 2s linear infinite;
+}
+
+.electric-current2.ball-5 {
+    animation-delay: 2s;
+}
+
+.shadow-image{
+    filter: drop-shadow(2px 2px 2px #ffffff );
+}
